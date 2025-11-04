@@ -1,0 +1,288 @@
+﻿/* ===================== Skill Path – Dark Neon Theme ===================== */
+
+/* Tokens */
+:root {
+    --bg1: #0a0f1f;
+    --bg2: #131a30;
+    --surface: #171f36;
+    --ink: #e6ebf6;
+    --muted: #a1abc2;
+    --cyan: #22d3ee;
+    --blue: #5aa2ff;
+    --purple: #7c3aed;
+    --radius: 18px;
+}
+
+/* Base */
+* {
+    box-sizing: border-box
+}
+
+html, body {
+    height: 100%
+}
+
+body {
+    font-family: 'Inter',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    background: radial-gradient(900px 400px at 80% -10%, rgba(34,211,238,.18), transparent), radial-gradient(900px 500px at 10% -20%, rgba(90,162,255,.18), transparent), linear-gradient(180deg,var(--bg1),var(--bg2));
+    color: var(--ink);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Skip link */
+.sp-skip {
+    position: absolute;
+    left: 0;
+    top: -40px;
+    z-index: 9999;
+    background: var(--cyan);
+    color: #06222a;
+    padding: 8px 14px;
+    border-radius: 0 0 8px 0;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+    .sp-skip:focus {
+        top: 0
+    }
+
+/* Header / Nav */
+.sp-header {
+    background: rgba(20,25,40,.9);
+    backdrop-filter: blur(6px);
+    border-bottom: none !important; /* removes the thin white line */
+    box-shadow: none;
+    padding: .6rem 0;
+}
+
+.navbar .nav-link {
+    color: var(--muted);
+    transition: color .15s ease
+}
+
+    .navbar .nav-link:hover, .navbar .nav-link.active {
+        color: var(--ink)
+    }
+
+/* Buttons */
+.btn.sp-btn-primary {
+    background: linear-gradient(90deg,var(--cyan),var(--blue));
+    border: 0;
+    color: #031018;
+    font-weight: 800;
+    border-radius: 10px;
+    box-shadow: 0 10px 28px rgba(34,211,238,.28);
+}
+
+    .btn.sp-btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 14px 36px rgba(34,211,238,.38)
+    }
+
+.btn.sp-btn-ghost,
+.btn.sp-btn-ghost:focus,
+.btn.sp-btn-ghost:active {
+    color: #e8eefb !important;
+    border-color: rgba(255,255,255,.28) !important;
+}
+
+    .btn.sp-btn-ghost:hover {
+        background: rgba(255,255,255,.08) !important;
+        color: #ffffff !important;
+        border-color: rgba(255,255,255,.35) !important;
+    }
+
+/* Main wrapper */
+.sp-main {
+    padding-bottom: 40px
+}
+
+/* Hero */
+.sp-hero {
+    padding: 100px 0 72px
+}
+
+.sp-hero-title {
+    font-weight: 800;
+    font-size: clamp(2rem,5.2vw,3.6rem);
+    color: #d7eaff; /* no background-clip:text to avoid warnings */
+    text-shadow: 0 0 28px rgba(90,162,255,.25);
+    letter-spacing: .2px;
+    margin: 0 0 12px 0;
+}
+
+.sp-hero-sub {
+    max-width: 760px;
+    margin: 0 auto 28px;
+    color: var(--muted);
+    font-size: 1.2rem
+}
+
+.sp-btn-cta {
+    background: linear-gradient(90deg,var(--cyan),var(--blue));
+    border: 0;
+    color: #05121a;
+    font-weight: 800;
+    border-radius: 999px;
+    box-shadow: 0 12px 38px rgba(34,211,238,.35),0 0 0 6px rgba(34,211,238,.10) inset;
+}
+
+    .sp-btn-cta:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 16px 44px rgba(34,211,238,.45),0 0 0 8px rgba(34,211,238,.12) inset
+    }
+
+/* Stats */
+.sp-stats {
+    background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,0));
+}
+
+.sp-stat {
+    background: rgba(255,255,255,.04);
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 14px;
+    padding: 18px 14px;
+    text-align: center;
+}
+
+.sp-stat-value {
+    font-weight: 800;
+    font-size: 1.6rem;
+    color: #dff3ff;
+}
+
+.sp-stat-label {
+    font-size: .85rem;
+    color: var(--muted);
+}
+
+/* Cards */
+.sp-card {
+    background: linear-gradient(180deg,var(--surface),rgba(19,26,48,.92));
+    border: 1px solid rgba(140,160,200,.18);
+    border-radius: var(--radius);
+    box-shadow: 0 16px 46px rgba(0,0,0,.45);
+    transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+
+    .sp-card:hover {
+        transform: translateY(-4px);
+        border-color: rgba(90,162,255,.45);
+        box-shadow: 0 22px 60px rgba(90,162,255,.22)
+    }
+
+.sp-badge {
+    background: rgba(34,211,238,.14);
+    color: #bdf4ff;
+    border: 1px solid rgba(34,211,238,.35);
+    border-radius: 999px;
+    padding: .28rem .7rem;
+    font-size: .85rem;
+    font-weight: 700;
+}
+
+.sp-link {
+    color: var(--cyan);
+    font-weight: 700;
+    text-decoration: none
+}
+
+    .sp-link:hover {
+        color: #17bcd4
+    }
+
+.sp-muted {
+    color: var(--muted)
+}
+
+.sp-card .h5 {
+    color: #e9f2ff
+}
+
+/* Course Icons */
+.sp-course-icon {
+    width: 84px;
+    height: 84px;
+    margin: 0 auto 12px;
+    display: grid;
+    place-items: center;
+    background: rgba(255,255,255,.04);
+    border: 1px solid rgba(255,255,255,.1);
+    border-radius: 16px;
+}
+
+    .sp-course-icon img {
+        width: 56px;
+        height: 56px;
+        display: block
+    }
+
+/* Equal alignment inside cards (badges + CTA line up) */
+.sp-card .card-body {
+    display: grid;
+    grid-template-rows: auto /* icon */
+    auto /* title */
+    1fr /* description grows */
+    auto /* badges */
+    auto; /* CTA */
+    height: 100%;
+}
+
+.sp-card .sp-course-icon {
+    margin-bottom: 12px;
+}
+
+.sp-card h3 {
+    margin-bottom: 10px;
+}
+
+.sp-card .sp-muted {
+    margin-bottom: 12px;
+}
+
+.sp-card .sp-meta {
+    margin-bottom: 12px;
+}
+
+.sp-card .sp-cta {
+    margin-top: 0;
+}
+
+/* Footer */
+.sp-footer {
+    background: #0e1428
+}
+
+    .sp-footer .sp-footer-link {
+        color: var(--muted);
+        text-decoration: none
+    }
+
+        .sp-footer .sp-footer-link:hover {
+            color: #eef4ff
+        }
+
+.sp-muted {
+    color: var(--muted)
+}
+
+/* Focus */
+:focus-visible {
+    outline: 3px solid #7fb5ff;
+    outline-offset: 2px
+}
+
+/* Responsive tweaks */
+@media (max-width: 991.98px) {
+    .navbar .nav-link {
+        padding: .4rem .6rem
+    }
+}
+
+@media (max-width: 767.98px) {
+    .sp-hero {
+        padding: 80px 0 60px
+    }
+}
